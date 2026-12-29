@@ -11,8 +11,8 @@ I build backend systems and web apps for health, campus, and business use. 5+ ye
 ## What I work on
 
 - **[Dietela](https://dietela.id)**: backend of a diet and nutrition platform serving 15,000+ program users. Payments (Midtrans, Bayarind), consultation booking, meal plans, progress tracking, and food search with Elasticsearch.
-- **STIAB Smaratungga**: campus systems for academics, task management, budgeting, and leave, plus the servers they run on.
-- **Merbabudev**: team projects for clients, including outlet back office, cashier, and delivery apps.
+- **[STIAB Smaratungga](https://smaratungga.ac.id/)**: campus systems for academics, task management, budgeting, and leave, plus the servers they run on.
+- **[Merbabudev](https://merbabudev.id/)**: team projects for clients, including outlet back office, cashier, and delivery apps.
 - **[selaluserasi.id](https://selaluserasi.id)**: my own free wedding planning app, built with Next.js and Supabase.
 
 Most of this code is private, so my public repositories show only a small part of my work.
@@ -31,12 +31,12 @@ Most of this code is private, so my public repositories show only a small part o
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [Memo](https://github.com/ivanyoga01/memo) | Memo and document workflow with multi-level approvals | Laravel, Filament |
+| [SIPMAS](https://github.com/ivanyoga01/pengaduan-masyarakat) | Public complaint system with verification, assignment, status history, and feature tests | Laravel, MySQL |
+| [Multi-TSP](https://github.com/ivanyoga01/multi-tsp) | Delivery route optimization with a genetic algorithm and interactive maps | Laravel, Leaflet |
+| [Memo](https://github.com/ivanyoga01/memo) | Memo and document workflow with multi-level, multi-branch approvals | Laravel, Filament |
+| [Notes API](https://github.com/ivanyoga01/test-be-Gencidev) | REST API with JWT login, input validation, and Jest tests | Node.js, Express.js, Prisma |
 | [IT Helpdesk](https://github.com/ivanyoga01/it-ticket-helpdesk) | IT support tickets with priorities, roles, and Excel/PDF reports | Laravel |
-| [Multi-TSP](https://github.com/ivanyoga01/multi-tsp) | Delivery route optimization with a genetic algorithm | Laravel, Leaflet |
-| [Poliklinik API](https://github.com/ivanyoga01/poliklinik-api) | API for patients, doctors, schedules, and medical records | CodeIgniter 4 |
-| [Tebak Gambar](https://github.com/ivanyoga01/tebak_gambar) | Picture quiz for learning human anatomy | Flutter |
-| [Weather App](https://github.com/ivanyoga01/weather-app) | City weather search with a favorites list | React |
+| [Prakiraan Cuaca](https://github.com/ivanyoga01/prakiraan-cuaca) | Weather forecasts from BMKG data, with early warnings and aid requests | Laravel |
 
 ## Contact
 
