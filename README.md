@@ -1,54 +1,44 @@
 # Hi, I'm Ivan 👋
 
-**Fullstack Developer (Backend Focus)** • Based in Indonesia
+**Fullstack Developer, Backend Focus** | Boyolali, Indonesia (UTC+7)
 
----
+I build backend systems and web apps for health, campus, and business use. 5+ years in IT, including 4+ years building production systems.
 
-## 🚀 About Me
-Passionate about building scalable and maintainable backend systems, currently creating solutions at [Dietela Indonesia](https://dietela.id).  
-I enjoy exploring server-side technologies and crafting responsive, robust applications.
+- 💼 Open to remote and freelance work
+- 🌐 Portfolio: [ivan-yoga.my.id](https://ivan-yoga.my.id)
+- 📄 [Download my CV](https://ivan-yoga.my.id/cv-muhammad-ivan-prayoga.pdf)
 
----
+## What I work on
 
-## 🛠 Technical Skills
+- **[Dietela](https://dietela.id)**: backend of a diet and nutrition platform serving 15,000+ program users. Payments (Midtrans, Bayarind), consultation booking, meal plans, progress tracking, and food search with Elasticsearch.
+- **STIAB Smaratungga**: campus systems for academics, task management, budgeting, and leave, plus the servers they run on.
+- **Merbabudev**: team projects for clients, including outlet back office, cashier, and delivery apps.
+- **[selaluserasi.id](https://selaluserasi.id)**: my own free wedding planning app, built with Next.js and Supabase.
 
-- **Backend:** Node.js, Express.js, PHP, Laravel, CodeIgniter  
-- **Database:** MySQL  
-- **Frontend & Tools:** React, Vue.js  
-- **Other:** Git, REST API, Authentication (JWT, OAuth)
+Most of this code is private, so my public repositories show only a small part of my work.
 
----
+## Tech stack
 
-## 📂 Projects
+| Area | Tools |
+|------|-------|
+| Backend | Node.js, Express.js, PHP, Laravel, Filament, CodeIgniter |
+| Frontend | React.js, Next.js, Vue.js, TypeScript, Tailwind CSS |
+| Database | MySQL, PostgreSQL, MongoDB, FirebirdSQL, Supabase, Elasticsearch |
+| Servers | Docker, Ubuntu Server, Windows Server, Prometheus, Grafana |
+| AI-assisted development | Claude Code, Codex, OpenCode |
 
-| Project | Description | Tech Stack | Repo |
-|--------|-------------|------------|------|
-| **Memo** | Laravel-based memo workflow management with multi-level approvals | PHP, Laravel | [Repo link](https://github.com/ivanyoga01/memo) |
-| **Tebak Gambar** | Interactive educational guessing game | JavaScript | [Repo link](https://github.com/ivanyoga01/tebak_gambar) |
-| **Kebun** | Plantation management system — farmers, land, crops, harvest analysis | Laravel, JS | [Repo link](https://github.com/ivanyoga01/kebun) |
-| **Prakiraan Cuaca** | Weather info, alerts, and disaster mitigation system | Laravel, JS | [Repo link](https://github.com/ivanyoga01/prakiraan-cuaca) |
-| **Tani (AgriTrack)** | Integrated platform for farmers to record harvest data | PHP, JS | [Repo link](https://github.com/ivanyoga01/tani) |
-| **Weather App** | React-based app with search and favorite cities | React, JS | [Repo link](https://github.com/ivanyoga01/weather-app) |
+## Public projects
 
----
+| Project | Description | Tech |
+|---------|-------------|------|
+| [Memo](https://github.com/ivanyoga01/memo) | Memo and document workflow with multi-level approvals | Laravel, Filament |
+| [IT Helpdesk](https://github.com/ivanyoga01/it-ticket-helpdesk) | IT support tickets with priorities, roles, and Excel/PDF reports | Laravel |
+| [Multi-TSP](https://github.com/ivanyoga01/multi-tsp) | Delivery route optimization with a genetic algorithm | Laravel, Leaflet |
+| [Poliklinik API](https://github.com/ivanyoga01/poliklinik-api) | API for patients, doctors, schedules, and medical records | CodeIgniter 4 |
+| [Tebak Gambar](https://github.com/ivanyoga01/tebak_gambar) | Picture quiz for learning human anatomy | Flutter |
+| [Weather App](https://github.com/ivanyoga01/weather-app) | City weather search with a favorites list | React |
 
-## 💼 Experience
-- **Fullstack Developer (Backend focus)** @ Dietela Indonesia  
-  Responsible for building and maintaining [dietela.id](https://dietela.id) & subdomains.
+## Contact
 
----
-
-## 📬 Contact Me
-- **Website:** [ivan-portofolio-mu.vercel.app](https://ivan-portofolio-mu.vercel.app/)  
-- **LinkedIn:** [linkedin.com/in/ivan-yoga](https://www.linkedin.com/in/ivan-yoga/)  
-- **Email:** ivan.yoga16@gmail.com  
-- **Instagram:** [@jokicodingboyolali](https://instagram.com/jokicodingboyolali)
-
----
-
-## 🎮 Interests
-Gaming • Anime & Manga  
-
----
-
-_Work Hard, Play Harder_
+- LinkedIn: [linkedin.com/in/ivan-yoga](https://www.linkedin.com/in/ivan-yoga/)
+- Email: ivan.yoga16@gmail.com
